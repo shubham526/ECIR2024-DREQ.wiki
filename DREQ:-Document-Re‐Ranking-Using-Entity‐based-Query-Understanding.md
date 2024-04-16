@@ -4,10 +4,8 @@ This is an online appendix for the paper. This page contains:
 - Instructions on how to execute the code. 
 - Links to datasets used and additional resources developed for this paper.
 
-Shield: [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
-
 All data associated with this work is licensed and released under a
-[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa]. The TREC Complex Answer Retrieval and entity aspect linking datasets have their individual licenses. For details, check the respective web pages.
+[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa]. The TREC datasets used in this work are subject to individual license restrictions.
 
 [![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
 
