@@ -12,4 +12,26 @@ All data associated with this work is licensed and released under a
 [cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
 [cc-by-sa-image]: https://licensebuttons.net/l/by-sa/4.0/88x31.png
 
-## :exclamation: Documentation coming soon!
+# 1. Downloads
+## 1.1. Publicly available datasets
+
+| Resource | Links |
+|:--------|:-------------|
+| CODEC | [[Github]](https://github.com/grill-lab/CODEC) [[Paper]](https://github.com/grill-lab/CODEC) |
+
+## 1.2. Datasets that require a license
+
+| Resource | Links | Comments |
+|:--------|:-------------|:-------------|
+| TREC Robust 2004 | [[Website]](https://trec.nist.gov/data/robust/04.guidelines.html) [[Collection]](https://trec.nist.gov/data/cd45/index.html) [[Queries]](https://trec.nist.gov/data/robust/04.testset.gz) [[Ground truth]](https://trec.nist.gov/data/robust/qrels.robust2004.txt) [[Paper]](https://www.nist.gov/publications/overview-trec-2004-robust-retrieval-track#:~:text=The%202004%20edition%20of%20the,performing%20topics%20to%20be%20investigated.) | -- |
+| TREC Core 2018 | [[Website]](https://trec-core.github.io/2018/) [[Collection]](https://trec.nist.gov/data/wapost/) [[Queries]](https://trec.nist.gov/data/core/topics2018.txt) [[Ground truth]](https://trec.nist.gov/data/core/qrels2018.txt) | Uses **v2** of the TREC Washington Post collection |
+| TREC News 2021 | [[Website]](http://trec-news.org/) [[Collection]](https://trec.nist.gov/data/wapost/) [[Queries]](https://trec.nist.gov/data/news/2021/newsir21-topics.txt) [[Ground truth]](https://trec.nist.gov/data/news/2021/qrels.background) | Uses **v4** of the TREC Washington Post collection. We address the **background linking** task in our work.|
+
+## 1.3. Resources released with this work
+
+| Resource | Comments |
+|:--------|:-------------|
+| [TREC Robust 2004](https://drive.google.com/drive/folders/1yDMZVi_fA0u8bNG-2jHMAUoiJx3twVkw?usp=sharing) | Data, runs, and BERT checkpoints for the document and entity ranking task.|
+| TREC Core 2018 | [[Website]](https://trec-core.github.io/2018/) [[Collection]](https://trec.nist.gov/data/wapost/) [[Queries]](https://trec.nist.gov/data/core/topics2018.txt) [[Ground truth]](https://trec.nist.gov/data/core/qrels2018.txt) | Uses **v2** of the TREC Washington Post collection |
+| TREC News 2021 | [[Website]](http://trec-news.org/) [[Collection]](https://trec.nist.gov/data/wapost/) [[Queries]](https://trec.nist.gov/data/news/2021/newsir21-topics.txt) [[Ground truth]](https://trec.nist.gov/data/news/2021/qrels.background) | Uses **v4** of the TREC Washington Post collection. We address the **background linking** task in our work.|
+
