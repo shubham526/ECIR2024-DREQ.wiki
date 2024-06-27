@@ -34,12 +34,32 @@ All data associated with this work is licensed and released under a
 We release the data, runs, and BERT checkpoints for the document and entity ranking tasks the paper addresses. Additionally, we also release the checkpoints and runs for the baselines in the paper. 
 
 Download the `tar.gz` file and extract the files using `tar -xvzf <file name>`. For example, `tar -xzvf robust04.tar.gz`. 
-
-| Resource | File | Size | Checksum |
-|:--------|:-------------|:-------------|:-------------|
-| [TREC Robust 2004](https://drive.google.com/uc?export=download&id=1Czqo3GacO69ngtV371ZRB5J2cduV7HEd) | 74 GB | `robust04.tar.gz`| `5f777d77634a44eb8e6754fbec7eff7562b5f74a867ded474032ecdcadc3bc52`|
-| [TREC Core 2018](https://drive.google.com/uc?export=download&id=1w05pDjPdvBKNbzd8VKWX6PIWS7hv-54R) | 25 GB | `core18.tar.gz`| `0532e2876c6c795f47781de5ec6aa2929638565503659f306b097b253ccb0b41`|
-| [TREC News 2021](https://drive.google.com/uc?export=download&id=1u4kqYGZ6asH6UnucyYrOr_v-itLkQaF9) | 40 GB | `news21.tar.gz`| `29cdf5a13349e0afef6b1af49225eb7b231bd6f924a53fcdad54e70b11c8a3ea`|
+<table>
+  <tr>
+    <th style="width: 20%;">Resource</th>
+    <th style="width: 20%;">Size</th>
+    <th style="width: 20%;">File</th>
+    <th style="width: 40%;">Checksum</th>
+  </tr>
+  <tr>
+    <td><a href="https://drive.google.com/uc?export=download&id=1Czqo3GacO69ngtV371ZRB5J2cduV7HEd">TREC Robust 2004</a></td>
+    <td>74 GB</td>
+    <td><code>robust04.tar.gz</code></td>
+    <td><code>5f777d77634a44eb8e6754fbec7eff7562b5f74a867ded474032ecdcadc3bc52</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://drive.google.com/uc?export=download&id=1w05pDjPdvBKNbzd8VKWX6PIWS7hv-54R">TREC Core 2018</a></td>
+    <td>25 GB</td>
+    <td><code>core18.tar.gz</code></td>
+    <td><code>0532e2876c6c795f47781de5ec6aa2929638565503659f306b097b253ccb0b41</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://drive.google.com/uc?export=download&id=1u4kqYGZ6asH6UnucyYrOr_v-itLkQaF9">TREC News 2021</a></td>
+    <td>40 GB</td>
+    <td><code>news21.tar.gz</code></td>
+    <td><code>29cdf5a13349e0afef6b1af49225eb7b231bd6f924a53fcdad54e70b11c8a3ea</code></td>
+  </tr>
+</table>
 
 ### 1.3.2. Entity linked corpus
 
@@ -217,10 +237,31 @@ An example line from Robust04 is given below (all entity links not included, thi
 }
 ```
 
-| Resource | File | Size | Checksum |
-|:--------|:-------------|:-------------|:-------------|
-| [TREC Robust 2004](https://drive.google.com/uc?export=download&id=1KK0eE6_2oSYUJYiOfgUskouAZCJ269Xy) | 180 MB | `robust04.jsonl.gz`| `cd630d0e6d609af0fa1065e015106220abd16ba363e1319467b191f4e9f9f2b5`|
-| [TREC Core 2018](https://drive.google.com/uc?export=download&id=16bMHg4iFkdxmM8RpxhvdkDNjvDdjTHKA) | 3.5 GB | `core18.jsonl.gz`| `a63b8928ebbf6277447c28f1e71f522f5d8ae33941aef130eb7e4b8a347cde7b`|
-| [TREC News 2021](https://drive.google.com/uc?export=download&id=1dGkhfjK3AhRnBmXnO2ml7gS59Tc-jG-H) | 4.7 GB | `news21.jsonl.gz`| `46a1eff3d09a0d2daaf3f24ef7543407d67f2025725d29e4fd74361d6b7987ce`|
+<table>
+  <tr>
+    <th style="width: 20%;">Resource</th>
+    <th style="width: 20%;">Size</th>
+    <th style="width: 20%;">File</th>
+    <th style="width: 40%;">Checksum</th>
+  </tr>
+  <tr>
+    <td><a href="https://drive.google.com/uc?export=download&id=1KK0eE6_2oSYUJYiOfgUskouAZCJ269Xy">TREC Robust 2004</a></td>
+    <td>180 MB</td>
+    <td><code>robust04.jsonl.gz</code></td>
+    <td><code>cd630d0e6d609af0fa1065e015106220abd16ba363e1319467b191f4e9f9f2b5</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://drive.google.com/uc?export=download&id=16bMHg4iFkdxmM8RpxhvdkDNjvDdjTHKA">TREC Core 2018</a></td>
+    <td>3.5 GB</td>
+    <td><code>core18.jsonl.gz</code></td>
+    <td><code>a63b8928ebbf6277447c28f1e71f522f5d8ae33941aef130eb7e4b8a347cde7b</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://drive.google.com/uc?export=download&id=1dGkhfjK3AhRnBmXnO2ml7gS59Tc-jG-H">TREC News 2021</a></td>
+    <td>4.7 GB</td>
+    <td><code>news21.jsonl.gz</code></td>
+    <td><code>46a1eff3d09a0d2daaf3f24ef7543407d67f2025725d29e4fd74361d6b7987ce</code></td>
+  </tr>
+</table>
 
 
