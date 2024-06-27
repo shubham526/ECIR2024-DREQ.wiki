@@ -1,7 +1,7 @@
 ---
 ## Footer
 
-**Last Updated:** April 16, 2024 at 2.48 PM BST.
+**Last Updated:** June 27, 2024 at 11.23 AM IST.
 
 **Contact Information:**  
 For questions or feedback, please contact us at [shubham.chatterjee94@gmail.com](mailto:shubham.chatterjee94@gmail.com).
