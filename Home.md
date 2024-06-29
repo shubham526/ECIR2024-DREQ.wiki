@@ -1,3 +1,4 @@
+# DREQ: Document Re‐Ranking Using Entity‐based Query Understanding
 Shubham Chatterjee, Iain Mackie, Jeff Dalton. 2024. [DREQ: Document Re-Ranking Using Entity-based Query Understanding](https://arxiv.org/abs/2401.05939). In _Proceedings of the 46th European Conference on Information Retrieval (ECIR 2024) ._
 
 This is an online appendix for the paper. It contains:
